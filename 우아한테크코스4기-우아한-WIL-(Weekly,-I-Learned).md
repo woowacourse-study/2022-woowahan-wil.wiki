@@ -12,7 +12,7 @@
 |[Stream 개념](https://hudi.blog/java-stream/)|`Stream`|`22-03-04`|
 |[람다 표현식과 함수형 인터페이스](https://hudi.blog/lambda-and-functional-interface/)|`함수형 인터페이스` `람다식`|`22-03-04`|
 |[Comparable 과 Comparator](https://hudi.blog/java-comparable-and-comparator/)|`Comparable` `Comparator`|`22-03-05`|
-|[자바 8 표준 API의 함수형 인터페이스 (Consumer, Supplier, Function, Operator, Predicate)](https://hudi.blog/functional-interface-of-standard-api-java-8/)|`함수형 인터페이스`|`22-03-05`|
+|[자바 8 표준 API의 함수형 인터페이스](https://hudi.blog/functional-interface-of-standard-api-java-8/)|`함수형 인터페이스`|`22-03-05`|
 |[EnumMap](https://hudi.blog/java-enum-map/)|`JCF`|`22-03-13`|
 |[Objects.requireNonNull 은 왜 사용할까?](https://hudi.blog/java-requirenonnull/)|`null`|`22-03-15`|
 |[Optional](https://hudi.blog/java-optional/)|`Optional`|`22-03-20`|
