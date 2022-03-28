@@ -56,4 +56,4 @@
 
 |글 제목|주제|작성일자|
 |------|---|---|
-|[알고쓰자 equals, hashCode](https://www.notion.so/equals-hashcode-234602c7e4f647779bdda126d8398873)|`equals` `hash`|`2022-03-27`|
+|[알고쓰자 equals, hashCode](https://prolog.techcourse.co.kr/studylogs/2163)|`equals` `hash`|`2022-03-27`|
