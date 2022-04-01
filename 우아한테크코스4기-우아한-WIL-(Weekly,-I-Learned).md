@@ -17,6 +17,7 @@
 |[Objects.requireNonNull 은 왜 사용할까?](https://hudi.blog/java-requirenonnull/)|`null`|`22-03-15`|
 |[Optional](https://hudi.blog/java-optional/)|`Optional`|`22-03-20`|
 |[BigInteger와 BigDecimal](https://hudi.blog/java-biginteger-bigdecimal/)|`BigInteger` `BigDecimal`|`22-03-27`|
+|[템플릿 메소드 패턴 (Template Method Pattern)](https://hudi.blog/template-method-pattern/)|`Design Pattern`|`22-04-01`|
 
 ## 토닉
 
