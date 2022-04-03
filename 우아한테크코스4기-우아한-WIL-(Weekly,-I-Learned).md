@@ -59,4 +59,4 @@
 |글 제목|주제|작성일자|
 |------|---|---|
 |[알고쓰자 equals, hashCode](https://pear-okapi-035.notion.site/equals-hashCode-234602c7e4f647779bdda126d8398873)|`equals` `hash`|`2022-03-27`|
-|[List.of vs Arrays.asList vs Collections.unmodifiableList]|(https://www.notion.so/List-of-vs-Arrays-asList-vs-Collections-unmodifiableList-7b3a7f5e9ff64f1b944572ab2c1efdc3)|`collection` immutable`|`2022-04-03`|
+|[List.of vs Arrays.asList vs Collections.unmodifiableList](https://www.notion.so/List-of-vs-Arrays-asList-vs-Collections-unmodifiableList-7b3a7f5e9ff64f1b944572ab2c1efdc3)|`collection` immutable`|`2022-04-03`|
