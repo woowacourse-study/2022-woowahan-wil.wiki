@@ -40,6 +40,7 @@
 |------|---|---|
 |[LinkedHashMap 불변객체 만들기](https://prolog.techcourse.co.kr/studylogs/2161)|`불변 객체`|`2022-03-28`|
 |[상태를 만들어봤는데..](https://prolog.techcourse.co.kr/studylogs/2162)|`상태 패턴`|`2022-03-28`|
+|[처음 만난 SparkJava](https://programmer-ririhan.tistory.com/419)|`Spark Java`|`2022.04.03`|
 
 ## 연로그
 
