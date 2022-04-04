@@ -46,6 +46,9 @@
 |글 제목|주제|작성일자|
 |------|---|---|
 |[페어 프로그래밍의 새로운 도전](https://prolog.techcourse.co.kr/studylogs/2164)|`페어 프로그래밍`|`2022-03-27`|
+|[깃 커밋 변경 내역에서 특정 키워드/파일 삭제하기](https://yeonyeon.tistory.com/211)|`Git`|`2022-03-31`|
+|[체스 1~3단계 학습 로그](https://yeonyeon.tistory.com/212)|`미션`|`2022-04-01`|
+|[반환 타입은 Stream보다 Collection](https://yeonyeon.tistory.com/213)|`Java`|`2022-04-03`|
 
 ## 리차드
 
@@ -53,6 +56,7 @@
 |------|---|---|
 |[객체의 행동으로 표현되는 책임과 역할(객체지향의 사실과 오해)](https://creampuffy.tistory.com/152)|`객체지향 프로그래밍`|`2022-03-25`|
 |[🤔 도메인(domain)은 무슨 뜻일까?!](https://creampuffy.tistory.com/153)|`Domain의 의미`|`2022-03-25`|
+|[페어 프로그래밍의 새로운 도전](https://prolog.techcourse.co.kr/studylogs/2164)|`페어 프로그래밍`|`2022-03-27`|
 
 ## 레오
 
