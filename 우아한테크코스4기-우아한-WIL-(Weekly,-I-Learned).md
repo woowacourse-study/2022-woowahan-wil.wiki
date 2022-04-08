@@ -57,6 +57,7 @@
 |------|---|---|
 |[객체의 행동으로 표현되는 책임과 역할(객체지향의 사실과 오해)](https://creampuffy.tistory.com/152)|`객체지향 프로그래밍`|`2022-03-25`|
 |[🤔 도메인(domain)은 무슨 뜻일까?!](https://creampuffy.tistory.com/153)|`Domain의 의미`|`2022-03-25`|
+|[다중 행 Insert 최적화 (Level 1 체스 미션 초기 체스판 구성)](https://creampuffy.tistory.com/154)|`MySQL Multi Value Insert`|`2022-04-09`|
 
 ## 레오
 
