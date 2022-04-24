@@ -18,6 +18,13 @@
 |[Optional](https://hudi.blog/java-optional/)|`Optional`|`22-03-20`|
 |[BigInteger와 BigDecimal](https://hudi.blog/java-biginteger-bigdecimal/)|`BigInteger` `BigDecimal`|`22-03-27`|
 |[템플릿 메소드 패턴 (Template Method Pattern)](https://hudi.blog/template-method-pattern/)|`Design Pattern`|`22-04-01`|
+|[원시 타입 대신 VO(Value Object)를 사용하자](https://hudi.blog/value-object/)|`객체지향`|`22-04-14`|
+|[의존성과 의존성 주입](https://hudi.blog/dependency-injection/)|`디자인패턴` `객체지향`|`22-04-18`|
+|[try-with-resources](https://hudi.blog/try-with-resources/)|`Java`|`22-04-19`|
+|[DTO의 개념과 사용범위](https://hudi.blog/data-transfer-object/)|`DTO`|`22-04-20`|
+|[직렬화(Serialization)와 역직렬화(Deserialization)](https://hudi.blog/serialization/)|`컴퓨터공학`|`22-04-21`|
+|[제어의 역전 (Inversion Of Control, IoC)](https://hudi.blog/inversion-of-control/)|`객체지향` `디자인패턴`|`22-04-22`|
+|[Spring Bean과 IoC Container](https://hudi.blog/spring-bean-and-spring-ioc-container/)|`Spring` `Java`|`22-04-0`|
 
 ## 토닉
 
