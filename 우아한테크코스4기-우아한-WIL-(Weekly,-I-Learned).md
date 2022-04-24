@@ -56,8 +56,10 @@
 |글 제목|주제|작성일자|
 |------|---|---|
 |[객체의 행동으로 표현되는 책임과 역할(객체지향의 사실과 오해)](https://creampuffy.tistory.com/152)|`OOP`|`2022-03-25`|
-|[🤔 도메인(domain)은 무슨 뜻일까?!](https://creampuffy.tistory.com/153)|`Domain`|`2022-03-25`|
-|[다중 행 Insert 최적화 (Level 1 체스 미션 초기 체스판 구성)](https://creampuffy.tistory.com/154)|`Database`|`2022-04-09`|
+|[🤔 도메인(domain)은 무슨 뜻일까?!](https://creampuffy.tistory.com/153)|`Domain`|`2022-03-25`|
+|[다중 행 Insert 최적화 (Level 1 체스 미션 초기 체스판 구성)](https://creampuffy.tistory.com/154)|`Database`|`2022-04-09`|
+|[Spring 의존성 주입 방법 중 생성자 주입을 사용해야 하는 이유](https://creampuffy.tistory.com/156)|`Spring`|`2022-04-22`|
+|[@Component 🆚 @Service 🆚 @ Repository](https://creampuffy.tistory.com/158)|`Spring`|`2022-04-23`|
 
 ## 레오
 
