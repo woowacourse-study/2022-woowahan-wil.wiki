@@ -74,3 +74,4 @@
 |------|---|---|
 |[알고쓰자 equals, hashCode](https://pear-okapi-035.notion.site/equals-hashCode-234602c7e4f647779bdda126d8398873)|`equals` `hash`|`2022-03-27`|
 |[List.of vs Arrays.asList vs Collections.unmodifiableList](https://prolog.techcourse.co.kr/studylogs/2178)|`Collection` `immutable`|`2022-04-03`|
+|[MySQL in 프로그래머스 고득점 Kit] (https://pear-okapi-035.notion.site/MySQL-in-Kit-31cc1223dd474fd889ac62d8312dabad)| `MySQL` `RDBMS`|`2022-04-24`|
