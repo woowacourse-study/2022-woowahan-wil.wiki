@@ -23,10 +23,10 @@
 
 |글 제목|주제|작성일자|
 |------|---|---|
-|[4단계 미션을 하면서 배운 것들](https://phantom-lake-336.notion.site/4-4eac02a163054699bbb19d33c1ac20a4)|`템플릿 패턴``spark java`|22-04-03|
-|[컬렉션의 크기는 내부에서 어떻게 바뀔까?](https://phantom-lake-336.notion.site/79781092b6444fa29f2c0449ce495d56)|`JCF`|22-03-21|
 |[체스에서 함수형 인터페이스 적용하기](https://phantom-lake-336.notion.site/de519d5ba01e4ebd9a32628232504f2c)|`함수형 인터페이스` `람다식`|22-03-27|
-|-|-|-|
+|[컬렉션의 크기는 내부에서 어떻게 바뀔까?](https://phantom-lake-336.notion.site/79781092b6444fa29f2c0449ce495d56)|`JCF`|22-03-21|
+|[4단계 미션을 하면서 배운 것들](https://phantom-lake-336.notion.site/4-4eac02a163054699bbb19d33c1ac20a4)|`템플릿 패턴``spark java`|22-04-03|
+|[Spring Bean이란?](https://phantom-lake-336.notion.site/Spring-Bean-df30615203ab4a7c969e83f6accd4d3b)|`spring` `bean`|22-04-24|
 
 ## 짱구
 
