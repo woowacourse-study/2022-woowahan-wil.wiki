@@ -58,6 +58,10 @@
 |[깃 커밋 변경 내역에서 특정 키워드/파일 삭제하기](https://yeonyeon.tistory.com/211)|`Git`|`2022-03-31`|
 |[체스 1~3단계 학습 로그](https://yeonyeon.tistory.com/212)|`미션`|`2022-04-01`|
 |[반환 타입은 Stream보다 Collection](https://yeonyeon.tistory.com/213)|`Java`|`2022-04-03`|
+|[사라진 SQLException](https://yeonyeon.tistory.com/215)|`Java`|`2022-04-07`|
+|[JDBC가 등장한 이유](https://yeonyeon.tistory.com/217)|`Java`, `JDBC`|`2022-04-15`|
+|[@ExceptionHandler](https://yeonyeon.tistory.com/218)|`Spring`|`2022-04-21`|
+|[]()|``|``|
 
 ## 리차드
 
