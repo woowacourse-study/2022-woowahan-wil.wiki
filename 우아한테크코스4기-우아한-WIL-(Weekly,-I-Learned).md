@@ -40,6 +40,7 @@
 |글 제목|주제|작성일자|
 |------|---|---|
 |[체스 미션에서 중복 없애기](https://puzzled-herring-e71.notion.site/d6b2ce0d0420477183070902d3ba0e62)|`전략 패턴`|`2022-03-28`|
+|[@RequestParam이 뭘까욤?](https://puzzled-herring-e71.notion.site/RequestParam-d1a0efbae3eb43ce88d9ba62038ade00)|`Spring`|`2022-04-23`|
 
 ## 엘리
 
