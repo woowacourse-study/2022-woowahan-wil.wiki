@@ -83,6 +83,8 @@
 |[다중 행 Insert 최적화 (Level 1 체스 미션 초기 체스판 구성)](https://creampuffy.tistory.com/154)|`Database`|`2022-04-09`|
 |[Spring 의존성 주입 방법 중 생성자 주입을 사용해야 하는 이유](https://creampuffy.tistory.com/156)|`Spring`|`2022-04-22`|
 |[@Component 🆚 @Service 🆚 @ Repository](https://creampuffy.tistory.com/158)|`Spring`|`2022-04-23`|
+|[우다다다 정리하는 레이어드 아키텍처](https://github.com/HJ-Rich/jwp-chess/blob/step2/docs/220501_%EC%9A%B0%EB%8B%A4%EB%8B%A4%EB%8B%A4_%EC%A0%95%EB%A6%AC%ED%95%98%EB%8A%94_%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C_%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98_.pdf)|`Architecture`|`2022-05-01`|
+|[네오 펀치, Room, PasswordEncoder](https://github.com/HJ-Rich/jwp-chess/blob/step2/docs/220502_%EB%84%A4%EC%98%A4_%ED%8E%80%EC%B9%98_-_Room_PasswordEncoder.pdf)|`OOP`|`2022-05-02`|
 
 ## 레오
 
