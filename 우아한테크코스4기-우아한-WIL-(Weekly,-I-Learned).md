@@ -24,7 +24,9 @@
 |[DTO의 개념과 사용범위](https://hudi.blog/data-transfer-object/)|`DTO`|`22-04-20`|
 |[직렬화(Serialization)와 역직렬화(Deserialization)](https://hudi.blog/serialization/)|`컴퓨터공학`|`22-04-21`|
 |[제어의 역전 (Inversion Of Control, IoC)](https://hudi.blog/inversion-of-control/)|`객체지향` `디자인패턴`|`22-04-22`|
-|[Spring Bean과 IoC Container](https://hudi.blog/spring-bean-and-spring-ioc-container/)|`Spring` `Java`|`22-04-0`|
+|[Spring Bean과 IoC Container](https://hudi.blog/spring-bean-and-spring-ioc-container/)|`Spring` `Java`|`22-04-23`|
+|[계층화 아키텍처 (Layered Architecture)](https://hudi.blog/layered-architecture/)|`Backend`|`22-04-30`|
+|[혼란스러운 도메인, 도메인 모델, 도메인 객체 용어 정리 😵‍💫](https://hudi.blog/domain-domain-model-domain-object/)|`DDD`|`22-04-30`|
 
 ## 토닉
 
