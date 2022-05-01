@@ -47,8 +47,12 @@
 |글 제목|주제|작성일자|
 |------|---|---|
 |[LinkedHashMap 불변객체 만들기](https://prolog.techcourse.co.kr/studylogs/2161)|`불변 객체`|`2022-03-28`|
-|[상태를 만들어봤는데..](https://prolog.techcourse.co.kr/studylogs/2162)|`상태 패턴`|`2022-03-28`|
-|[처음 만난 SparkJava](https://programmer-ririhan.tistory.com/419)|`Spark Java`|`2022-04-03`|
+|[상태를 만들어봤는데..](https://prolog.techcourse.co.kr/studylogs/2162)|`디자인 패턴`|`2022-03-28`|
+|[처음 만난 SparkJava](https://programmer-ririhan.tistory.com/419)|`Java`|`2022-04-03`|
+|[DAO, DTO, Service, Controller (feat. 체스미션)](https://programmer-ririhan.tistory.com/423)|`Java`|`2022-04-06`|
+|[Spark Java에서 에러 메시지 전송하기](https://programmer-ririhan.tistory.com/424)|`Java`|`2022-04-07`|
+|[LIMIT에는 OFFSET을 지정할 수 있다.](https://programmer-ririhan.tistory.com/425)|`MySQL`|`2022-04-29`|
+|[간단히 스프링 부트(Spring Boot)에 대해 알아보자!](https://programmer-ririhan.tistory.com/426)|`Spring`|`2022-05-01`|
 
 ## 연로그
 
