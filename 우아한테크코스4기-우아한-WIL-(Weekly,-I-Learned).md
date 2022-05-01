@@ -36,6 +36,7 @@
 |[컬렉션의 크기는 내부에서 어떻게 바뀔까?](https://phantom-lake-336.notion.site/79781092b6444fa29f2c0449ce495d56)|`JCF`|22-03-21|
 |[4단계 미션을 하면서 배운 것들](https://phantom-lake-336.notion.site/4-4eac02a163054699bbb19d33c1ac20a4)|`템플릿 패턴``spark java`|22-04-03|
 |[Spring Bean이란?](https://phantom-lake-336.notion.site/Spring-Bean-df30615203ab4a7c969e83f6accd4d3b)|`spring` `bean`|22-04-24|
+|[서블릿이란?](https://phantom-lake-336.notion.site/50649bb9ce434c649e9df2d635147e0e)|`servlet` `spring`|22-05-01|
 
 ## 짱구
 
