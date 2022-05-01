@@ -61,6 +61,8 @@
 |[사라진 SQLException](https://yeonyeon.tistory.com/215)|`Java`|`2022-04-07`|
 |[JDBC가 등장한 이유](https://yeonyeon.tistory.com/217)|`Java`, `JDBC`|`2022-04-15`|
 |[@ExceptionHandler](https://yeonyeon.tistory.com/218)|`Spring`|`2022-04-21`|
+|[여러가지 의존성 주입](https://yeonyeon.tistory.com/220)|`Spring`, `DI`|`2022-04-28`|
+|[@RequestBody는 왜 빈 생성자가 필요할까?](https://yeonyeon.tistory.com/221)|`Spring`, `@RequestBody`, `ObjectMapper`|`2022-05-01`|
 |[]()|``|``|
 
 ## 리차드
