@@ -56,6 +56,8 @@
 |[Spark Java에서 에러 메시지 전송하기](https://programmer-ririhan.tistory.com/424)|`Java`|`2022-04-07`|
 |[LIMIT에는 OFFSET을 지정할 수 있다.](https://programmer-ririhan.tistory.com/425)|`MySQL`|`2022-04-29`|
 |[간단히 스프링 부트(Spring Boot)에 대해 알아보자!](https://programmer-ririhan.tistory.com/426)|`Spring`|`2022-05-01`|
+|[Spring의 트랜잭션](https://ririhan.notion.site/Transaction-Management-49b99ea927b14be6aae5ff7805747a5e)|`Spring`|`2022-05-01`|
+
 
 ## 연로그
 
