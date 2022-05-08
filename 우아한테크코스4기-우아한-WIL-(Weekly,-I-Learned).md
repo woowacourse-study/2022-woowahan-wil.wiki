@@ -27,6 +27,10 @@
 |[Spring Bean과 IoC Container](https://hudi.blog/spring-bean-and-spring-ioc-container/)|`Spring` `Java`|`22-04-23`|
 |[계층화 아키텍처 (Layered Architecture)](https://hudi.blog/layered-architecture/)|`Backend`|`22-04-30`|
 |[혼란스러운 도메인, 도메인 모델, 도메인 객체 용어 정리 😵‍💫](https://hudi.blog/domain-domain-model-domain-object/)|`DDD`|`22-04-30`|
+|[REST(Representational State Transfer) API](https://hudi.blog/rest-api/)|`REST`|`22-05-04`|
+|[[DB] 트랜잭션(Transaction)](https://hudi.blog/transaction/)|`Database`|`22-05-04`|
+|[POJO (Plain Old Java Object)](https://hudi.blog/plain-old-java-object/)|`Java`|`22-05-05`|
+|[DAO (Data Access Object)](https://hudi.blog/data-access-object/)|`Java`|`22-05-05`|
 
 ## 토닉
 
