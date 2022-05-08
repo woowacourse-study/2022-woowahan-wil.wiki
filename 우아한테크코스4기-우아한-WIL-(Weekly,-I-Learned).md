@@ -72,6 +72,8 @@
 |[@ExceptionHandler](https://yeonyeon.tistory.com/218)|`Spring`|`2022-04-21`|
 |[여러가지 의존성 주입](https://yeonyeon.tistory.com/220)|`Spring`, `DI`|`2022-04-28`|
 |[@RequestBody는 왜 빈 생성자가 필요할까?](https://yeonyeon.tistory.com/221)|`Spring`, `@RequestBody`, `ObjectMapper`|`2022-05-01`|
+|[체스 미션 학습 로그](https://yeonyeon.tistory.com/222)|`Spring`|`2022-05-02`|
+|[Spring과 Transaction](https://yeonyeon.tistory.com/223)|`Spring`, `Transaction`|`2022-05-08`|
 |[]()|``|``|
 
 ## 리차드
