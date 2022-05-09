@@ -62,6 +62,8 @@
 |[LIMIT에는 OFFSET을 지정할 수 있다.](https://programmer-ririhan.tistory.com/425)|`MySQL`|`2022-04-29`|
 |[간단히 스프링 부트(Spring Boot)에 대해 알아보자!](https://programmer-ririhan.tistory.com/426)|`Spring`|`2022-05-01`|
 |[Spring의 트랜잭션](https://ririhan.notion.site/Transaction-Management-49b99ea927b14be6aae5ff7805747a5e)|`Spring`|`2022-05-01`|
+|[단위 테스트 vs. 통합 테스트 vs. 인수 테스트](https://www.notion.so/ririhan/vs-vs-532e1df8a9f34c319fb8e0e596c86060)|`Test`|`2022-05-09`|
+|[The Clean Architecture](https://www.notion.so/ririhan/The-Clean-Architecture-14c1e006dcb84fcdb34eee9e5e1aa3ae)|`Architecture`|`2022-05-09`|
 
 
 ## 연로그
