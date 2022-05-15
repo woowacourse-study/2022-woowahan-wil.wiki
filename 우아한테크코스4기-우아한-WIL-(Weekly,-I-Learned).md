@@ -107,4 +107,4 @@
 |[MySQL in 프로그래머스 고득점 Kit](https://pear-okapi-035.notion.site/MySQL-in-Kit-31cc1223dd474fd889ac62d8312dabad)| `MySQL` `RDBMS`|`2022-04-24`|
 |[코딩을 지탱하는 기술 3장](https://pear-okapi-035.notion.site/20f3f9b68aae4bc1aa39703526c2fc3b)| `JVM` `함수형 프로그래밍`|`2022-05-01`|
 |[코딩을 지탱하는 기술 4, 5, 7 장](https://pear-okapi-035.notion.site/4-5-7-2f515da22f9e43b08f8c9b9b161f4f1e)| `Assembly` `Scope`|`2022-05-08`|
-|[코딩을 지탱하는 기술 8 장] (https://pear-okapi-035.notion.site/8-bae4cf0fff17474a99a8701adb417ff8)| `Type` `Generics`|`2022-05-15`|
+|[코딩을 지탱하는 기술 8 장](https://pear-okapi-035.notion.site/8-bae4cf0fff17474a99a8701adb417ff8)| `Type` `Generics`|`2022-05-15`|
