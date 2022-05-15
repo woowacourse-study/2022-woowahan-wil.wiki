@@ -31,6 +31,7 @@
 |[[DB] 트랜잭션(Transaction)](https://hudi.blog/transaction/)|`Database`|`22-05-04`|
 |[POJO (Plain Old Java Object)](https://hudi.blog/plain-old-java-object/)|`Java`|`22-05-05`|
 |[DAO (Data Access Object)](https://hudi.blog/data-access-object/)|`Java`|`22-05-05`|
+|[테스트 더블 (Test Double)](https://hudi.blog/test-double/)|`Test`|`22-05-15`|
 
 ## 토닉
 
