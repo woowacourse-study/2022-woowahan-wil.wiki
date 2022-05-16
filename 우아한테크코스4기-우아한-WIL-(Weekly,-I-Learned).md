@@ -83,6 +83,7 @@
 |[@RequestBody는 왜 빈 생성자가 필요할까?](https://yeonyeon.tistory.com/221)|`Spring`, `@RequestBody`, `ObjectMapper`|`2022-05-01`|
 |[체스 미션 학습 로그](https://yeonyeon.tistory.com/222)|`Spring`|`2022-05-02`|
 |[Spring과 Transaction](https://yeonyeon.tistory.com/223)|`Spring`, `Transaction`|`2022-05-08`|
+|[Optional 잘 사용하기](https://yeonyeon.tistory.com/224)|`Java`, `Optional`|`2022-05-12`|
 |[]()|``|``|
 
 ## 리차드
