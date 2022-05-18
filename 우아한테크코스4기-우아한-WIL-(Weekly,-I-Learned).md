@@ -32,6 +32,7 @@
 |[POJO (Plain Old Java Object)](https://hudi.blog/plain-old-java-object/)|`Java`|`22-05-05`|
 |[DAO (Data Access Object)](https://hudi.blog/data-access-object/)|`Java`|`22-05-05`|
 |[테스트 더블 (Test Double)](https://hudi.blog/test-double/)|`Test`|`22-05-15`|
+|[격리된 테스트 (Isolated Test) (feat. Spring 에서 테스트 격리하기)](https://hudi.blog/isolated-test/)|`Test` `Spring`|`22-05-19`|
 
 ## 토닉
 
