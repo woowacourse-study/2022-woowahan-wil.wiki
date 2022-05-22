@@ -45,6 +45,7 @@
 |[서블릿이란?](https://phantom-lake-336.notion.site/50649bb9ce434c649e9df2d635147e0e)|`servlet` `spring`|22-05-01|
 |[지하철 1,2 단계 피드백 및 이슈](https://phantom-lake-336.notion.site/1-2-9806ca30674148b687326f8f67a2932a)|`spring test` `jackson`|22-05-09|
 |[트랜잭션](https://phantom-lake-336.notion.site/Transactional-b7f6c79684f14ee0869c21850e8e507b)|`transaction` `@transactional`|22-05-15|
+|[Spring Configuration](https://phantom-lake-336.notion.site/Spring-Configuration-e1490e49370e4137829b2d21f096c55b)|`spring` `Configuration`|22-05-23|
 
 ## 짱구
 
