@@ -108,7 +108,7 @@
 |[네오 펀치, Room, PasswordEncoder](https://github.com/HJ-Rich/jwp-chess/blob/step2/docs/220502_%EB%84%A4%EC%98%A4_%ED%8E%80%EC%B9%98_-_Room_PasswordEncoder.pdf)|`OOP`|`2022-05-02`|
 |[우당탕탕 Repository 제작기 (feat. Reflection)](https://creampuffy.tistory.com/159)|`Reflection`|`2022-05-06`|
 |[🆙 테스트 어려운 부분 끌어올리기 (feat. Spring 체스 게임방)](https://creampuffy.tistory.com/161)|`Test`|`2022-05-15`|
-|[find vs get (네이밍 컨벤션과 JPA에서의 내부 동작 차이)](https://creampuffy.tistory.com/162)|`Naming Convention`, `JPA`|`2022-05-24`|
+|[find vs get (네이밍 컨벤션과 JPA에서의 내부 동작 차이)](https://creampuffy.tistory.com/162)|`Naming Convention`|`2022-05-24`|
 |[스프링 통합 테스트에 사용되는 도구와 설정들(Sql, Transactional, JdbcTestUtils)](https://creampuffy.tistory.com/163)|`Test`|`2022-05-24`|
 
 ## 레오
