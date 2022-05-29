@@ -70,6 +70,7 @@
 |[Spring의 트랜잭션](https://ririhan.notion.site/Transaction-Management-49b99ea927b14be6aae5ff7805747a5e)|`Spring`|`2022-05-01`|
 |[단위 테스트 vs. 통합 테스트 vs. 인수 테스트](https://ririhan.notion.site/vs-vs-532e1df8a9f34c319fb8e0e596c86060)|`Test`|`2022-05-09`|
 |[The Clean Architecture](https://ririhan.notion.site/The-Clean-Architecture-14c1e006dcb84fcdb34eee9e5e1aa3ae)|`Architecture`|`2022-05-09`|
+|[네트워크 맛보기.. 츄르릅🤤](https://prolog.techcourse.co.kr/studylogs/2406)|'Network'|'2022-05-30'|
 
 
 ## 연로그
