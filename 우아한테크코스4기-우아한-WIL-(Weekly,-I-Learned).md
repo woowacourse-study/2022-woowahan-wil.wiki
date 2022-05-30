@@ -93,7 +93,9 @@
 |[Optional 잘 사용하기](https://yeonyeon.tistory.com/224)|`Java`, `Optional`|`2022-05-12`|
 |[지하철 노선도 미션 1~2 단계 학습 로그](https://yeonyeon.tistory.com/225)|`Spring`, `Java`|`2022-05-18`|
 |[Duplicate key XXX 에러](https://yeonyeon.tistory.com/226)|`Java`|`2022-05-18`|
-|[]()|``|``|
+|[@Aspect는 컴포넌트 스캔 대상일까?](https://yeonyeon.tistory.com/229)|`Spring`|`2022-05-22`|
+|[내가 설정하지 않았지만 동작하는 어노테이션](https://yeonyeon.tistory.com/230)|`Spring`, `SpringBoot`|`2022-05-28`|
+|[지하철 경로 미션 1~2 단계 학습 로그](https://yeonyeon.tistory.com/231)|`Java`|`2022-05-29`|
 
 ## 리차드
 
